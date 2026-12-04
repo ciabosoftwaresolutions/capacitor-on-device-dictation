@@ -1,6 +1,6 @@
 {
   "name": "@ciabosoftwaresolutions/capacitor-on-device-dictation",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Private speech-to-text for Capacitor: on-device only on iOS, macOS (iPad apps) and Android — audio never leaves the device.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -27,7 +27,14 @@
   "keywords": [
     "capacitor",
     "plugin",
-    "native"
+    "speech-recognition",
+    "dictation",
+    "speech-to-text",
+    "on-device",
+    "offline",
+    "privacy",
+    "ios",
+    "android"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",

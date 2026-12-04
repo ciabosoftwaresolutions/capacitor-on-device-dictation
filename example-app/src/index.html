@@ -11,14 +11,20 @@
   </head>
   <body>
     <main>
-      <h1>Capacitor Test Plugin Project</h1>
+      <h1>On-device dictation</h1>
       <p>
         This project can be used to test out the functionality of your plugin. Nothing in the
         <em>example-app/</em> folder will be published to npm when using this template, so you can create away!
       </p>
-      <label for="echoInput">Echo Text:</label>
-      <input type="text" id="echoInput" name="echoInput" value="Hello World!" />
-      <button onclick="testEcho()">Click Me!</button>
+      <label for="language">Language:</label>
+      <input type="text" id="language" value="en-US" />
+      <p>
+        <button onclick="checkAvailable()">Check availability</button>
+        <button onclick="startDictation()">Start</button>
+        <button onclick="stopDictation()">Stop</button>
+      </p>
+      <p id="status"></p>
+      <p id="transcript"></p>
     </main>
 
     <script src="./js/example.js" type="module"></script>
